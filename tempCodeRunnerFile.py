@@ -1,7 +1,0 @@
-print(student)
-# print(type(student))
-# print(student.get("name"))
-# print(student.get("age", "Age not found"))
-# print(student.keys())
-# print(student.values())
-# print(student.items())
