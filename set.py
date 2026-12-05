@@ -1,5 +1,5 @@
 #create a set
-companies={'appl','bgb','dgth'}
+companies={'appl','bgb','dgth','appl','bgb','dgth'}
 print(companies)
 
 list=[12,45,65,65,87,98,65]
@@ -17,3 +17,6 @@ print(type(s))
 t=set()
 print(t)
 print(type(t))
+
+prices={67,38,29,23}
+print(len(prices))
